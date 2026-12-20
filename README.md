@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on WWEX Group Logistics<br>🌱 I’m currently learning Building AI Agents<br>👯 I’m looking to collaborate on Scaling projects
+🔭 I’m currently working on ShipStation Global Logistics<br>🌱 I’m currently learning Building AI Agents<br>👯 I’m looking to collaborate on Scaling projects
 
 
 ## 🌐 Socials:
